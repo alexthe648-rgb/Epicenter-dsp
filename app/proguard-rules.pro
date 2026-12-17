@@ -1,0 +1,1 @@
+# proguard vacío (minify desactivado)
